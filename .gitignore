@@ -1,0 +1,22 @@
+# === 隱私與個人資料（絕對不可上傳）===
+browser_profile/
+tv_player_data.json
+*.corrupted.bak
+_temp_user_data_backup/
+
+# === Python 虛擬環境與快取 ===
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# === PyInstaller 打包輸出 ===
+build/
+dist/
+*.spec
+
+# === PyCharm / 作業系統雜項 ===
+.idea/
+.DS_Store
+Thumbs.db
