@@ -9,7 +9,7 @@
 
 不想安裝 Python 環境？直接下載打包好的執行檔即可使用：
 
-1. 前往本專案的 **[Releases（最新發行版本）](https://github.com/你的帳號/TVPlayer/releases/latest)** 頁面。
+1. 前往本專案的 **[Releases（最新發行版本）](https://github.com/HHHso/TVPlayer/releases/latest)** 頁面。
 2. 下載最新版本的壓縮檔（`TV電視播放器_v1.0.0.zip`）或單檔執行檔（`TV電視播放器.exe`）。
 3. 解壓縮後直接雙擊 **`TV電視播放器.exe`** 即可啟動（若 Windows 跳出 SmartScreen 提醒，點「其他資訊 → 仍要執行」即可）。
 
